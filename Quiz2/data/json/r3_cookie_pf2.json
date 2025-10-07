@@ -1,0 +1,51 @@
+{
+  "recipe_name": "Best Chocolate Chip Cookies",
+  "data_provenance": {
+    "source_url": "https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/",
+    "date_scraped": "2025-10-07",
+    "raw_text": "1 cup (2 sticks) butter, softened; 1 cup white sugar; 1 cup packed brown sugar; 2 eggs; 2 teaspoons vanilla extract; 1 teaspoon baking soda; 2 teaspoons hot water; 1/2 teaspoon salt; 3 cups all-purpose flour; 2 cups semisweet chocolate chips; 1 cup chopped walnuts (optional). Directions: Preheat oven to 350°F (175°C). In a large bowl, cream together butter, white sugar, and brown sugar until smooth. Beat in eggs one at a time, then stir in vanilla. Dissolve baking soda in hot water; add to the batter along with salt. Stir in flour, chocolate chips, and walnuts (if using). Drop spoonfuls of dough onto ungreased baking sheets. Bake for about 10 minutes, or until edges are golden brown. Let cookies cool on the baking sheet for a few minutes before transferring to a wire rack."
+  },
+  "macronutrients": {
+    "calories": 200,
+    "protein_g": 2,
+    "carbs_g": 27,
+    "fat_g": 10
+  },
+  "ingredients": [
+    {"name": "butter", "quantity": "227", "unit": "g"},
+    {"name": "white sugar", "quantity": "200", "unit": "g"},
+    {"name": "brown sugar", "quantity": "220", "unit": "g"},
+    {"name": "eggs", "quantity": "2", "unit": "pieces"},
+    {"name": "vanilla extract", "quantity": "10", "unit": "mL"},
+    {"name": "baking soda", "quantity": "5", "unit": "mL"},
+    {"name": "hot water", "quantity": "10", "unit": "mL"},
+    {"name": "salt", "quantity": "2.5", "unit": "mL"},
+    {"name": "all-purpose flour", "quantity": "375", "unit": "g"},
+    {"name": "semisweet chocolate chips", "quantity": "340", "unit": "g"},
+    {"name": "chopped walnuts", "quantity": "120", "unit": "g"}
+  ],
+  "instructions": [
+    {"step": 1, "action": "Preheat the oven to 175°C.", "duration_min": 10},
+    {"step": 2, "action": "Add butter to a large bowl.", "duration_min": 0},
+    {"step": 3, "action": "Add white sugar and brown sugar to the bowl.", "duration_min": 0},
+    {"step": 4, "action": "Cream the butter and sugars until smooth.", "duration_min": 5},
+    {"step": 5, "action": "Add one egg to the bowl.", "duration_min": 0},
+    {"step": 6, "action": "Beat the mixture until combined.", "duration_min": 1},
+    {"step": 7, "action": "Add the second egg to the bowl.", "duration_min": 0},
+    {"step": 8, "action": "Beat the mixture until combined.", "duration_min": 1},
+    {"step": 9, "action": "Add vanilla extract to the mixture.", "duration_min": 0},
+    {"step": 10, "action": "Dissolve baking soda in hot water.", "duration_min": 1},
+    {"step": 11, "action": "Add dissolved baking soda and salt to the batter.", "duration_min": 1},
+    {"step": 12, "action": "Add flour to the batter.", "duration_min": 1},
+    {"step": 13, "action": "Stir the batter until combined.", "duration_min": 2},
+    {"step": 14, "action": "Add chocolate chips to the batter.", "duration_min": 0},
+    {"step": 15, "action": "Add chopped walnuts to the batter if using.", "duration_min": 0},
+    {"step": 16, "action": "Stir the batter until evenly mixed.", "duration_min": 2},
+    {"step": 17, "action": "Drop spoonfuls of dough onto ungreased baking sheets.", "duration_min": 2},
+    {"step": 18, "action": "Place the baking sheets in the oven.", "duration_min": 0},
+    {"step": 19, "action": "Bake the cookies until the edges are golden brown.", "duration_min": 10},
+    {"step": 20, "action": "Remove the baking sheets from the oven.", "duration_min": 0},
+    {"step": 21, "action": "Let the cookies cool on the baking sheet.", "duration_min": 3},
+    {"step": 22, "action": "Transfer the cookies to a wire rack to cool completely.", "duration_min": 5}
+  ]
+}

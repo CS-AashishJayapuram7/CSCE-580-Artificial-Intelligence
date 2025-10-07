@@ -1,0 +1,13 @@
+[
+  { "name": "butter", "quantity": 1, "unit": "cup" },
+  { "name": "white sugar", "quantity": 1, "unit": "cup" },
+  { "name": "brown sugar, packed", "quantity": 1, "unit": "cup" },
+  { "name": "eggs", "quantity": 2, "unit": "" },
+  { "name": "vanilla extract", "quantity": 2, "unit": "teaspoons" },
+  { "name": "baking soda", "quantity": 1, "unit": "teaspoon" },
+  { "name": "hot water", "quantity": 2, "unit": "teaspoons" },
+  { "name": "salt", "quantity": 0.5, "unit": "teaspoon" },
+  { "name": "all-purpose flour", "quantity": 3, "unit": "cups" },
+  { "name": "semisweet chocolate chips", "quantity": 2, "unit": "cups" },
+  { "name": "chopped walnuts (optional)", "quantity": 1, "unit": "cup" }
+]

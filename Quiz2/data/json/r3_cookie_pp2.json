@@ -1,0 +1,15 @@
+ [ 
+    {"step": 1, "action": "Preheat the oven to 350°F (175°C).", "duration_min": 10},
+    {"step": 2, "action": "Cream butter, white sugar, and brown sugar together until smooth.", "duration_min": 5},
+    {"step": 3, "action": "Beat in one egg.", "duration_min": 1},
+    {"step": 4, "action": "Beat in the second egg.", "duration_min": 1},
+    {"step": 5, "action": "Stir in vanilla extract.", "duration_min": 1},
+    {"step": 6, "action": "Dissolve baking soda in hot water.", "duration_min": 1},
+    {"step": 7, "action": "Add dissolved baking soda and salt to the batter.", "duration_min": 1},
+    {"step": 8, "action": "Stir in flour.", "duration_min": 2},
+    {"step": 9, "action": "Add semisweet chocolate chips and walnuts.", "duration_min": 1},
+    {"step": 10, "action": "Drop spoonfuls of dough onto ungreased baking sheets.", "duration_min": 2},
+    {"step": 11, "action": "Bake cookies until edges are golden brown.", "duration_min": 10},
+    {"step": 12, "action": "Let cookies cool on the baking sheet for a few minutes.", "duration_min": 3},
+    {"step": 13, "action": "Transfer cookies to a wire rack to cool completely.", "duration_min": 5}
+  ]

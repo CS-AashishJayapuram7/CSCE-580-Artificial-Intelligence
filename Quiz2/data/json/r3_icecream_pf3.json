@@ -1,0 +1,39 @@
+{
+  "recipe_name": "Very Chocolate Ice Cream",
+  "data_provenance": {
+    "source_url": "https://www.allrecipes.com/recipe/56803/very-chocolate-ice-cream/",
+    "date_scraped": "2025-10-07",
+    "raw_text": "1 cup milk; 3/4 cup white sugar; 1/2 cup unsweetened cocoa powder; Pinch of salt; 3 egg yolks, lightly beaten; 2 ounces semisweet chocolate, chopped; 2 cups heavy cream; 1 teaspoon vanilla extract; In a saucepan, combine milk, sugar, cocoa powder, and salt. Bring to a simmer. Gradually whisk half of the hot milk mixture into the egg yolks. Return mixture to the saucepan. Cook over medium heat, stirring constantly, until the mixture thickens slightly (do not boil). Remove from heat and stir in the chopped chocolate until melted. Transfer to a bowl, cover, and refrigerate until completely chilled. Stir in heavy cream and vanilla. Pour into an ice cream maker and freeze according to manufacturer’s instructions."
+  },
+  "macronutrients": {
+    "calories": 0,
+    "protein_g": 0,
+    "carbs_g": 0,
+    "fat_g": 0
+  },
+  "ingredients": [
+    { "name": "milk", "quantity": 240, "unit": "ml" },
+    { "name": "white sugar", "quantity": 150, "unit": "g" },
+    { "name": "unsweetened cocoa powder", "quantity": 50, "unit": "g" },
+    { "name": "salt", "quantity": "pinch", "unit": "" },
+    { "name": "egg yolks", "quantity": 3, "unit": "" },
+    { "name": "semisweet chocolate", "quantity": 57, "unit": "g" },
+    { "name": "heavy cream", "quantity": 480, "unit": "ml" },
+    { "name": "vanilla extract", "quantity": 1, "unit": "teaspoon" }
+  ],
+  "instructions": [
+    "1. Combine milk, sugar, cocoa powder, and salt in a saucepan.",
+    "2. Bring mixture to a simmer.",
+    "3. Whisk half of the hot milk mixture into the egg yolks gradually.",
+    "4. Return egg mixture to the saucepan.",
+    "5. Cook over medium heat and stir constantly until mixture thickens slightly.",
+    "6. Remove saucepan from heat.",
+    "7. Stir in chopped semisweet chocolate until melted.",
+    "8. Transfer mixture to a bowl.",
+    "9. Cover the bowl.",
+    "10. Refrigerate until completely chilled.",
+    "11. Stir in heavy cream and vanilla extract.",
+    "12. Pour mixture into an ice cream maker.",
+    "13. Freeze according to manufacturer’s instructions."
+  ]
+}

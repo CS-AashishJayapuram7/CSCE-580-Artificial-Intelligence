@@ -1,0 +1,10 @@
+[
+    {"name": "milk", "quantity": "1", "unit": "cup"},
+    {"name": "white sugar", "quantity": "0.75", "unit": "cup"},
+    {"name": "unsweetened cocoa powder", "quantity": "0.5", "unit": "cup"},
+    {"name": "salt", "quantity": "1", "unit": "pinch"},
+    {"name": "egg yolks", "quantity": "3", "unit": "pieces"},
+    {"name": "semisweet chocolate", "quantity": "2", "unit": "ounces"},
+    {"name": "heavy cream", "quantity": "2", "unit": "cups"},
+    {"name": "vanilla extract", "quantity": "1", "unit": "teaspoon"}
+  ],

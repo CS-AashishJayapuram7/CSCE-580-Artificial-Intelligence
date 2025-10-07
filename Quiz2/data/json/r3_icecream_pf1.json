@@ -1,0 +1,38 @@
+{
+  "recipe_name": "Chocolate Ice Cream",
+  "data_provenance": {
+    "source_url": "https://www.allrecipes.com/recipe/56803/very-chocolate-ice-cream/",
+    "date_scraped": "2025-10-07",
+    "raw_text": "1 cup milk; 3/4 cup white sugar; 1/2 cup unsweetened cocoa powder; Pinch of salt; 3 egg yolks, lightly beaten; 2 ounces semisweet chocolate, chopped; 2 cups heavy cream; 1 teaspoon vanilla extract. Directions: In a saucepan, combine milk, sugar, cocoa powder, and salt. Bring to a simmer. Gradually whisk half of the hot milk mixture into the egg yolks. Return mixture to the saucepan. Cook over medium heat, stirring constantly, until the mixture thickens slightly (do not boil). Remove from heat and stir in the chopped chocolate until melted. Transfer to a bowl, cover, and refrigerate until completely chilled. Stir in heavy cream and vanilla. Pour into an ice cream maker and freeze according to manufacturer’s instructions."
+  },
+  "macronutrients": {
+    "calories": 290,
+    "protein_g": 5,
+    "carbs_g": 25,
+    "fat_g": 20
+  },
+  "ingredients": [
+    {"name": "milk", "quantity": "1", "unit": "cup"},
+    {"name": "white sugar", "quantity": "0.75", "unit": "cup"},
+    {"name": "unsweetened cocoa powder", "quantity": "0.5", "unit": "cup"},
+    {"name": "salt", "quantity": "1", "unit": "pinch"},
+    {"name": "egg yolks", "quantity": "3", "unit": "pieces"},
+    {"name": "semisweet chocolate", "quantity": "2", "unit": "ounces"},
+    {"name": "heavy cream", "quantity": "2", "unit": "cups"},
+    {"name": "vanilla extract", "quantity": "1", "unit": "teaspoon"}
+  ],
+  "instructions": [
+    {"step": 1, "action": "Combine milk, sugar, cocoa powder, and salt in a saucepan.", "duration_min": 2},
+    {"step": 2, "action": "Bring the mixture to a simmer.", "duration_min": 5},
+    {"step": 3, "action": "Whisk half of the hot milk mixture into the egg yolks gradually.", "duration_min": 2},
+    {"step": 4, "action": "Return the egg mixture to the saucepan.", "duration_min": 1},
+    {"step": 5, "action": "Cook the mixture over medium heat while stirring constantly until thickened slightly.", "duration_min": 5},
+    {"step": 6, "action": "Remove the saucepan from heat.", "duration_min": 0},
+    {"step": 7, "action": "Stir in chopped chocolate until melted.", "duration_min": 2},
+    {"step": 8, "action": "Transfer the mixture to a bowl.", "duration_min": 1},
+    {"step": 9, "action": "Cover the bowl and refrigerate until completely chilled.", "duration_min": 60},
+    {"step": 10, "action": "Stir in heavy cream and vanilla extract.", "duration_min": 1},
+    {"step": 11, "action": "Pour the mixture into an ice cream maker.", "duration_min": 1},
+    {"step": 12, "action": "Freeze according to manufacturer’s instructions.", "duration_min": 30}
+  ]
+}
