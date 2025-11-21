@@ -13,6 +13,4 @@
 
 
 ProjectB/data/tokenized_data.pt
-ProjectB/results/models/distilbert_finetuned_best_model.pt
-ProjectB/data/
 ProjectB/results/models/
