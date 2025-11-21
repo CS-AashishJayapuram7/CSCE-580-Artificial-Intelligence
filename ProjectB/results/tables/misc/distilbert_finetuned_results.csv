@@ -1,0 +1,2 @@
+model,test_accuracy,test_precision,test_recall,test_f1,test_loss,training_time,inference_time,epochs,learning_rate,batch_size
+DistilBERT Fine-tuned,0.9221333333333334,0.9163598106259864,0.9290666666666667,0.9226694915254238,0.32510291480733305,1150.3679385185242,24.63089370727539,3,2e-05,16

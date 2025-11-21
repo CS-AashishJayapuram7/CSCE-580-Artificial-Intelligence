@@ -1,0 +1,17 @@
+model_name,metric_name,score,passed_threshold,threshold_applied,generated_text,reference_text
+Classical ML - Logistic Regression,Jaccard,1.0,True,0.5,negative,negative
+Classical ML - Logistic Regression,ROUGE_rouge1,1.0,True,0.5,negative,negative
+Classical ML - Logistic Regression,ROUGE_rouge2,0.0,False,0.5,negative,negative
+Classical ML - Logistic Regression,ROUGE_rougeL,1.0,True,0.5,negative,negative
+Base DistilBERT,Jaccard,0.0,False,0.5,positive,negative
+Base DistilBERT,ROUGE_rouge1,0.0,False,0.5,positive,negative
+Base DistilBERT,ROUGE_rouge2,0.0,False,0.5,positive,negative
+Base DistilBERT,ROUGE_rougeL,0.0,False,0.5,positive,negative
+Fine-tuned DistilBERT,Jaccard,1.0,True,0.5,negative,negative
+Fine-tuned DistilBERT,ROUGE_rouge1,1.0,True,0.5,negative,negative
+Fine-tuned DistilBERT,ROUGE_rouge2,0.0,False,0.5,negative,negative
+Fine-tuned DistilBERT,ROUGE_rougeL,1.0,True,0.5,negative,negative
+GPT-2 ,Jaccard,1.0,True,0.5,negative,negative
+GPT-2 ,ROUGE_rouge1,1.0,True,0.5,negative,negative
+GPT-2 ,ROUGE_rouge2,0.0,False,0.5,negative,negative
+GPT-2 ,ROUGE_rougeL,1.0,True,0.5,negative,negative
