@@ -1,0 +1,18 @@
+# Large model files
+*.pt
+*.pth
+*.pkl
+*.h5
+*.ckpt
+*.safetensors
+
+# Tokenized data
+**/tokenized_data.pt
+**/data/*.pt
+
+
+
+ProjectB/data/tokenized_data.pt
+ProjectB/results/models/distilbert_finetuned_best_model.pt
+ProjectB/data/
+ProjectB/results/models/
