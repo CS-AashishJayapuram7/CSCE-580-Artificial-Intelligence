@@ -14,6 +14,7 @@ This project compares different AI approaches for sentiment analysis on the IMDB
 - GPT-2: 
 
 ## Project Structure
+```bash
 ProjectB/
 │
 ├── code/
@@ -76,7 +77,7 @@ ProjectB/
 │   |   |   ├── model_comparison.csv
 │
 └── README.md                            # This file
-
+```
 
 ## Project Components:
 **Dataset Overview** 
