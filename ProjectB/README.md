@@ -20,8 +20,8 @@ ProjectB/
 ├── code/
 │   ├── 01_data_preprocessing.ipynb      # Data loading and preprocessing
 │   ├── 02_finetune_distilbert.ipynb     # Fine-tune DistilBERT (50 points)
-│   ├── 03_base_and_gpt2_eval.ipynb      # Base models evaluation (60 points)
-│   ├── 04_classical_ml.ipynb            # Classical ML models (30 points)
+│   ├── 03_base_and_gpt2_comp_eval.ipynb      # Base models evaluation (60 points)
+│   ├── 04_classical_ml-model.ipynb            # Classical ML models (30 points)
 │   └── 05_analysis_tc_graphs.ipynb      # Analysis & test cases (180 points)
 │
 ├── data/
@@ -139,6 +139,8 @@ Here's where to find everything for grading
 | **Final Report (PDF)**                 | `/report/CSCE 580 Project B Report_AJ-V1.pdf`                                                    | 50         |
 | **Project Instructions PDF**           | `/misc/CSCE580-Fall2025-Project_ Using LLMs for Classification on IMDB Movie Review Dataset.pdf` | —          |
 
-Note: The .pt and .pkl are in my .gitignore file due to which its not pushed to github as the file size are tremendously large.
+**Notes** 
+- The .pt and .pkl files are in .gitignore due to large file size and are not pushed to GitHub.
+- All .ipynb notebooks are fully executed with outputs visible.
 
 
