@@ -21,8 +21,7 @@ finals/
 │   └── misc_data/                                  # duplicate CSV file.  
 │
 ├── misc/
-|   ├── Final-CSCE580_4Dec2025.pdf                  # The Final Exam Instructions
-|   ├── ChatGPT (University Provided) - Text [Extractor](https://chatgpt.com/g/g-doLYgv5ks-text-extractor) - Conversation [Link](https://chatgpt.com/share/e/6939c247-7960-800a-bb8c-6b95adbe4161)   
+|   ├── Final-CSCE580_4Dec2025.pdf                  # The Final Exam Instructions 
 |   └── PaperPres-CSCE580.pdf                       # The presentation I chose for option Q1a
 |
 ├── responses/
@@ -30,3 +29,7 @@ finals/
 │
 └── README.md                                       # This file
 ```
+
+## External LInks
+ChatGPT (University Provided) - Text [Extractor](https://chatgpt.com/g/g-doLYgv5ks-text-extractor)  
+ChatGPT Conversation Link - [View Conversation](https://chatgpt.com/share/e/6939c247-7960-800a-bb8c-6b95adbe4161)   
